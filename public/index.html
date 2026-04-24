@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BFHL Hierarchy API</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header>
+        <h1>BFHL Hierarchy Explorer</h1>
+        <p>Enter edges like <code>A->B</code> on separate lines, then submit.</p>
+      </header>
+
+      <section class="input-section">
+        <label for="edges">Node relationships</label>
+        <textarea id="edges" placeholder="A->B\nA->C\nB->D"></textarea>
+        <button id="submitBtn">Submit to /bfhl</button>
+        <div id="errorMessage" class="error-message"></div>
+      </section>
+
+      <section class="output-section" id="outputSection" hidden>
+        <h2>API Response</h2>
+        <div id="responseContainer"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
